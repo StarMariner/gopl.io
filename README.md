@@ -8,10 +8,19 @@ These example programs are licensed under a <a rel="license" href="http://creati
 
 You can download, build, and run the programs with the following commands:
 
-	$ export GOPATH=$HOME/gobook            # choose workspace directory
-	$ go get gopl.io/ch1/helloworld         # fetch, build, install
-	$ $GOPATH/bin/helloworld                # run
+    1. Choose a directory under your home folder to store the examples.
+
+    Linux/macOS:
+      $ cd ~/gopl_book								
+
+	Windows:
+      $ cd %USERPROFILE%\gopl_book
+
+	2. Download and run the examples.
+	  $ git clone https://github.com/adonovan/gopl.io.git	    # use git clone, to copy the examples to your device.
+	  $ go run ./ch1/helloworld 								# Run an example program
 	Hello, 世界
+
 
 Many of the programs contain comments of the form `//!+` and `//!-`.
 These comments bracket the parts of the programs that are excerpted in the
